@@ -1,3 +1,5 @@
 Django==4.2.7
 djangorestframework==3.14.0
-python-decouple==3.8  # For environment variables (optional)
+djangorestframework-simplejwt==5.3.1  # For JWT auth
+django-cors-headers==4.3.1
+python-decouple==3.8 # For environment variables (optional)
